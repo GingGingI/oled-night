@@ -1,0 +1,11 @@
+[package]
+name="oled-night"
+version="1.1.0"
+edition="2024"
+[dependencies]
+raw-window-handle="0.6"
+gpui={version="=0.2.2",default-features=false,features=["runtime_shaders"]}
+[profile.dev]
+debug=0
+debug-assertions=false
+strip="symbols"
